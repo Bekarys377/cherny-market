@@ -2,7 +2,7 @@
 :root{--base:#0b0c0d;--panel:#181a1d;--line:#34373b;--white:#f7f8fa;--gray:#a7aeb6;--green:#abfa42;--violet:#9142fa;--lavender:#cbaaff;--gap:16px}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-body{margin:auto;width:min(1200px,92%);background:var(--base);color:var(--white);font:500 16px/1.25 Manrope,sans-serif;padding-bottom:32px}
+body{margin:auto;width:min(1680px,94%);background:var(--base);color:var(--white);font:500 16px/1.25 Manrope,sans-serif;padding-bottom:32px}
 h1,h2,h3,p{margin:0}
 h1,h2,.logo{letter-spacing:-.04em;font-weight:800}
 h1{font-size:clamp(26px,7vw,44px)}
