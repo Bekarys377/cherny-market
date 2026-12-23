@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CHERNY MARKET — игровая периферия</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<header>
+<a class="logo" href="#home">CHERNY <span>MARKET</span></a>
+<button id="menu" aria-controls="nav" aria-expanded="false">Меню ☰</button>
+<nav id="nav"><a href="#catalog" data-i>Каталог</a><button data-info="delivery" data-i>Доставка</button><button data-info="contacts" data-i>Контакты</button></nav>
+<div class="tools">
+<select id="lang" aria-label="Язык"><option value="ru" lang="ru">Русский</option><option value="kk" lang="kk">Қазақша</option><option value="en" lang="en">English</option></select>
+<a class="basket" href="#cart"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h3l3 13h11l3-9H6"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><b data-i>Корзина</b><em id="qty">0</em></a>
+</div>
+</header>
+<main>
+<section id="home">
+<div class="hero">
+<div class="copy">
+<strong data-i>LOGITECH　 /　 ИГРОВЫЕ МЫШИ</strong>
+<h1>PRO X3<br>SUPERSTRIKE</h1>
+<div class="actions"><a class="cta" href="#product/mouse" data-i>Смотреть товар　→</a><b>109 990 ₸</b></div>
+</div>
+<img src="images/mouse.png" alt="Logitech G Pro X3 Superstrike">
+</div>
+<div id="catalog"><h2 data-i>Каталог</h2>
+<span id="count" role="status">8 товаров</span></div>
+<div id="filter" role="group" aria-label="Категории товаров">
+  <button type="button" data-category="" aria-pressed="true" aria-controls="cards" data-i>Все товары</button>
+  <button type="button" data-category="mouse" aria-pressed="false" aria-controls="cards" data-i>Мыши</button>
+  <button type="button" data-category="headset" aria-pressed="false" aria-controls="cards" data-i>Гарнитуры</button>
+  <button type="button" data-category="monitor" aria-pressed="false" aria-controls="cards" data-i>Мониторы</button>
+  <button type="button" data-category="mic" aria-pressed="false" aria-controls="cards" data-i>Микрофоны</button>
+  <button type="button" data-category="keyboard" aria-pressed="false" aria-controls="cards" data-i>Клавиатуры</button>
+  <button type="button" data-category="pad" aria-pressed="false" aria-controls="cards" data-i>Коврики</button>
+  <button type="button" data-category="gpu" aria-pressed="false" aria-controls="cards" data-i>Видеокарты</button>
+  <button type="button" data-category="ps5" aria-pressed="false" aria-controls="cards" data-i>Консоли</button>
+</div>
+<div class="grid" id="cards"></div>
+</section>
+<section id="product" hidden></section>
+<section id="cart" hidden></section>
+<section id="order" hidden>
+<a class="back" id="return">←　Вернуться к товару</a>
+<h1 data-i>Оформление заказа</h1>
+<form class="grid" novalidate>
+<div class="panel">
+<h2 data-i>Контактные данные</h2>
+<label><b data-i>Имя и фамилия</b><input name="customer" autocomplete="name" placeholder="Введите имя и фамилию" required maxlength="80" aria-describedby="nameError"><small id="nameError"></small></label>
+<label><b data-i>Номер телефона</b><input name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___ __ __" required maxlength="22" aria-describedby="phoneError"><small id="phoneError"></small></label>
+<label><b data-i>Электронная почта</b><input type="email" name="email" autocomplete="email" placeholder="name@example.com" required maxlength="120" aria-describedby="emailError"><small id="emailError"></small></label>
+<span data-i>Учебная форма. Используйте вымышленные данные.</span>
+</div>
+<div class="panel">
+<h2 data-i>Ваш заказ</h2>
+<div id="summary"></div>
+<button class="cta" type="submit" data-i>Подтвердить заказ</button>
+<span data-i>Оплата при получении</span>
+</div>
+</form>
+</section>
+</main>
+<footer><b>© CHERNY MARKET</b><button data-info="contacts" data-i>Астана　 /　 hello@cherny.example</button></footer>
+<dialog aria-labelledby="heading"><h2 id="heading"></h2><p></p><button class="cta" id="close" data-i>Закрыть</button></dialog>
+</body>
+</html>
