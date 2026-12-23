@@ -10,7 +10,7 @@ const products = [
   {id:'ps5', ext:'webp', category:'Игровая консоль', name:'Sony<br>PlayStation 5 Pro', price:850990, color:'Бело-чёрный', specs:{'Платформа':'PlayStation 5','Геймпад':'DualSense'}}
 ];
 const money = n => n.toLocaleString('ru-RU') + ' ₸';
-const photo = p => 'src="'+p.id+'.'+(p.ext||'png')+'" alt="'+title(p).replace('<br>',' ')+'">';
+const photo = p => '<img src="'+p.id+'.'+(p.ext||'png')+'" alt="'+title(p).replace('<br>',' ')+'">';
 const line = (key,value) => '<div class="line"><span>'+key+'</span><b>'+value+'</b></div>';
 // Русские строки служат ключами. Далее идут казахский и английский переводы.
 const translations = {
